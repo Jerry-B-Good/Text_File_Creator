@@ -1,2 +1,2 @@
 # Text_File_Creator
-This is My First Python I/O
+Hello! In this assignment, you will be learning how to create a Python program that accepts user input and writes it to an external text file. This task will give you hands-on experience working with file handling in Python, which is an important skill when dealing with data storage or user-generated content.
